@@ -1,4 +1,4 @@
-<img src="assets/logo.png" alt="Screenbird" width="80" height="80">
+![Screenbird](assets/logo.png)
 
 # Screenbird plugin
 
@@ -46,12 +46,25 @@ After you connect, it can do what you allowed for the team you chose, such as:
 
 - See your screens, whether they are online, what they show and their uptime, and take a screenshot.
 - Upload and import files, and find your files, designs, apps, playlists and schedules.
-- Create designs and change their texts, images and colors. AI designs count toward your account's AI budget, with at most 20 per hour.
+- Create designs and change their texts, images and colors. A design is made by putting your text into a template and adding stock photos; no images, video or audio are generated. At most 20 designs per hour.
 - Create and update data feeds that designs show live.
 - Build playlists and schedules and set what a screen shows.
 - Show content on a screen or sub-screen for a while and switch it back.
 
 Every change is written to the Screenbird activity log, and most changes can be undone (the assistant can do that for you). You can also let a connection propose changes that a person approves in Screenbird first. Permanent deletes are not available to apps, and billing is managed in Screenbird only.
+
+## Data
+
+Everything goes through the Screenbird MCP server and the account you signed in with. Nothing is sent to other services by this plugin.
+
+What is sent to Screenbird:
+
+- Text you give for designs, data feeds, playlists and schedules.
+- Files you upload: the assistant asks Screenbird for an upload URL and sends the file to that URL, which belongs to Screenbird.
+- Files you import by URL: you give a public https address and Screenbird downloads the file from it.
+- Screenshots of your own screens: Screenbird takes them from your paired screens and returns them to the assistant on request.
+
+Designs use stock photos from a public library. Screenbird does not generate images, video or audio for them.
 
 ## Support
 

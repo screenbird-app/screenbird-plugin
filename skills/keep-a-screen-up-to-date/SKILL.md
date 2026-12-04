@@ -21,7 +21,3 @@ A data feed is a JSON document (an object or array, at most 256 KB). Texts, imag
 1. `get_design_fields` lists the named fields of a design with their key, type, current value and limits.
 2. `update_design_fields` with `{"<key>": "<new value>"}`: text, an image or video as a file id of the team, a QR code as a URL or text, a color as hex. Bring a new image in first with `import_file` (public https URL) or `upload_file`.
 3. Check with `preview_design` or `take_screenshot` on a screen that shows it. Field changes cannot be undone, so note the old values first.
-
-## Information from another system
-
-If the values come from a system that keeps running (a POS, a booking system, a sports score), write a small script or automation that calls the Screenbird REST API to update the feed. Docs: https://api.screenbird.app/v1/llms.txt.
