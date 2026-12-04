@@ -1,5 +1,3 @@
-![Screenbird](https://screenbird.app/logo.svg)
-
 # Screenbird plugin
 
 Manage your [Screenbird](https://screenbird.app) digital signage from Claude Code, Cursor and other AI apps: see what is live, put content on a screen, upload files, make and change designs, keep screens current with data feeds, and plan content with playlists and schedules.

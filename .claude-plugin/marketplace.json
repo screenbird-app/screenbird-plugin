@@ -10,7 +10,7 @@
       "name": "screenbird",
       "source": "./",
       "description": "Manage Screenbird digital signage from your AI assistant: screens, files, designs, data feeds, playlists and schedules.",
-      "version": "2.0.2"
+      "version": "2.0.3"
     }
   ]
 }

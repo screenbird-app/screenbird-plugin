@@ -1,7 +1,7 @@
 {
   "name": "screenbird",
   "displayName": "Screenbird",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Manage Screenbird digital signage from your AI assistant: screens, files, designs, data feeds, playlists and schedules.",
   "author": {
     "name": "Screenbird",
@@ -18,6 +18,5 @@
     "mcp",
     "data feeds",
     "playlists"
-  ],
-  "logo": ".claude-plugin/icon.png"
+  ]
 }
