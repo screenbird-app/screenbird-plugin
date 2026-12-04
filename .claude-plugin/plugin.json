@@ -1,8 +1,8 @@
 {
   "name": "screenbird",
   "displayName": "Screenbird",
-  "version": "1.0.0",
-  "description": "Manage Screenbird digital signage screens: see what is live, put content on a screen and create designs.",
+  "version": "2.0.0",
+  "description": "Manage Screenbird digital signage from your AI assistant: screens, files, designs, data feeds, playlists and schedules.",
   "author": {
     "name": "Screenbird",
     "url": "https://screenbird.app"
@@ -15,7 +15,9 @@
     "screens",
     "displays",
     "menu boards",
-    "mcp"
+    "mcp",
+    "data feeds",
+    "playlists"
   ],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://screenbird.app/en/help/getting-started/claude-chatgpt",

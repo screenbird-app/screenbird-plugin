@@ -2,14 +2,18 @@
 
 # Screenbird plugin
 
-Manage your [Screenbird](https://screenbird.app) digital signage screens from Claude Code, Cursor and other AI apps: see what is live, put content on a screen and create designs.
+Manage your [Screenbird](https://screenbird.app) digital signage from Claude Code, Cursor and other AI apps: see what is live, put content on a screen, upload files, make and change designs, keep screens current with data feeds, and plan content with playlists and schedules.
 
 ## What's included
 
 - **Connector**: the Screenbird MCP server at `https://mcp.screenbird.app/mcp`.
-- **`show-on-screen`**: show content on a screen or sub-screen, now or until a set time, and switch it back afterwards.
-- **`make-a-design`**: create a menu, announcement or poster from a description, then show it on a screen.
-- **`check-screens`**: see which screens are offline and what each one is showing, and get help setting up a new screen.
+- **`show-on-screen`**: show content on a screen or sub-screen, now, until a set time or permanently, and check it with a screenshot.
+- **`make-a-design`**: create a menu, announcement or poster, change its texts, images and colors, and check it with a preview.
+- **`keep-a-screen-up-to-date`**: keep prices, menus, opening hours or scores current with a data feed or design fields.
+- **`plan-content`**: upload or import files, build playlists and schedules, and put them on screens.
+- **`check-screens`**: see which screens are offline, what each one shows and its uptime, and set up a new screen.
+
+The connector has 73 tools. Reference: [api.screenbird.app/v1/llms.txt](https://api.screenbird.app/v1/llms.txt).
 
 ## Installation
 
@@ -38,14 +42,16 @@ You can disconnect at any time in Screenbird under **Settings**, then **Connecti
 
 Without signing in, the assistant can search the Screenbird help center, give installation steps for a device and check whether a device works with Screenbird.
 
-After you connect, and only within the team you chose, it can:
+After you connect, it can do what you allowed for the team you chose, such as:
 
-- See your screens, whether they are online and what they are showing.
-- Find your files, designs and apps.
-- Show content on a screen or sub-screen, permanently or until a time you set, and switch a screen back to its normal content.
-- Create designs. Each design counts toward your account's AI budget, with at most 20 designs per hour.
+- See your screens, whether they are online, what they show and their uptime, and take a screenshot.
+- Upload and import files, and find your files, designs, apps, playlists and schedules.
+- Create designs and change their texts, images and colors. AI designs count toward your account's AI budget, with at most 20 per hour.
+- Create and update data feeds that designs show live.
+- Build playlists and schedules and set what a screen shows.
+- Show content on a screen or sub-screen for a while and switch it back.
 
-It cannot delete anything, change playlists or schedules, pair screens or see your billing.
+Every change is written to the Screenbird activity log, and most changes can be undone (the assistant can do that for you). You can also let a connection propose changes that a person approves in Screenbird first. Permanent deletes are not available to apps, and billing is managed in Screenbird only.
 
 ## Support
 

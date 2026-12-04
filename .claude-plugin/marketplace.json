@@ -1,6 +1,6 @@
 {
   "name": "screenbird",
-  "description": "Manage Screenbird digital signage screens: see what is live, put content on a screen and create designs.",
+  "description": "Manage Screenbird digital signage from your AI assistant: screens, files, designs, data feeds, playlists and schedules.",
   "owner": {
     "name": "Screenbird",
     "url": "https://screenbird.app"
@@ -9,7 +9,8 @@
     {
       "name": "screenbird",
       "source": "./",
-      "description": "Manage Screenbird digital signage screens: see what is live, put content on a screen and create designs."
+      "description": "Manage Screenbird digital signage from your AI assistant: screens, files, designs, data feeds, playlists and schedules.",
+      "version": "2.0.0"
     }
   ]
 }
