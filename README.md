@@ -66,6 +66,17 @@ What is sent to Screenbird:
 
 Designs use stock photos from a public library. Screenbird does not generate images, video or audio for them.
 
+## AI processing
+
+Two tools pass your request to an AI model that writes the result:
+
+- `create_design`: the description you give is passed to an AI model that writes the design (template choice, texts and layout).
+- `edit_design_with_ai`: the instruction you give, together with the existing design, is passed to the same model, which rewrites the design.
+
+The model is Claude Haiku 5.5, made by Anthropic. Screenbird runs it through its own Anthropic account (via Cloudflare AI Gateway); your text is not sent to a model under your own account. Each design uses the Screenbird account's monthly AI budget.
+
+All other tools, including `search_help`, do not use an AI model: they read, search or change your Screenbird account directly.
+
 ## Support
 
 - Help center: [screenbird.app/en/help](https://screenbird.app/en/help)

@@ -21,6 +21,8 @@ Prefer fields over a new design:
 3. For a change in plain words that fields do not cover, use `edit_design_with_ai`: it keeps the template, rewrites the texts from the instruction and may add stock photos; no images are generated (at most 20 per hour). `get_design` and `update_design` work on the full design JSON for exact layout changes.
 4. Check again with `preview_design`. Screens that show the design update right away.
 
+AI processing: `create_design` and `edit_design_with_ai` pass the user's text to an AI model (Claude Haiku 5.5 by Anthropic) that writes the design. Screenbird runs that model through its own Anthropic account. No other tool uses an AI model.
+
 Field changes and instruction edits cannot be undone, so read the fields first if the user may want the old values back.
 
 If the user wants the design on a screen, use the show-on-screen skill. For values that change often, such as prices or opening hours, use the keep-a-screen-up-to-date skill.
