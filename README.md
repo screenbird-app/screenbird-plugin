@@ -1,4 +1,4 @@
-![Screenbird](assets/logo.png)
+![Screenbird](https://screenbird.app/logo.svg)
 
 # Screenbird plugin
 

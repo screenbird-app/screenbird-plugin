@@ -19,5 +19,5 @@
     "data feeds",
     "playlists"
   ],
-  "logo": "assets/logo.png"
+  "logo": ".claude-plugin/icon.png"
 }

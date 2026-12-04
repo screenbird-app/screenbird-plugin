@@ -19,7 +19,7 @@
     "data feeds",
     "playlists"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://screenbird.app/en/help/getting-started/claude-chatgpt",
   "supportUrl": "https://screenbird.app/en/help",
   "privacyPolicyUrl": "https://screenbird.app/en/privacy",
